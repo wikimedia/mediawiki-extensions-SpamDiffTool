@@ -118,9 +118,9 @@ class SpamDiffTool extends UnlistedSpecialPage {
 				// and setting the EDIT_UPDATE flag in that case results in a
 				// failure...so instead of failing, attempt to create the page!
 				if ( $blacklistPageId > 0 ) {
-					$flags = EDIT_UPDATE | EDIT_DEFER_UPDATES | EDIT_AUTOSUMMARY;
+					$flags = EDIT_UPDATE | EDIT_AUTOSUMMARY;
 				} else {
-					$flags = EDIT_DEFER_UPDATES | EDIT_AUTOSUMMARY;
+					$flags = EDIT_AUTOSUMMARY;
 				}
 
 				$status = $wp->doUserEditContent( $content, $user, $summary, $flags );
