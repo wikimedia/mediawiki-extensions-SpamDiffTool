@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"spamdifftool": "اسپیم بلیک لسٹ دا انتظام کرو",
+	"spamdifftool-desc": "فرق ورقےآں توں اسپیم بلیک لسٹ وچ نویں اندراجات شامل کرݨ دا بنیادی طریقہ ݙیندا ہے",
+	"spamdifftool-block": "روکو:",
+	"spamdifftool-cant-edit": "معذرت - تہاکوں اسپیم بلیک لسٹ ترمیم کرݨ دی اجازت کائنی۔",
+	"spamdifftool-confirm": "تصدیق کرو جو تساں اے اندراجات اسپیم بلیک لسٹ وچ شامل کرݨا چاہندے او۔ ([$1 مسئلہ رپورٹ کرو]۔)",
+	"spamdifftool-no-text": "اسپیم بلیک لسٹ وچ شامل کرݨ کیتے کوئی متن کائنی۔",
+	"spamdifftool-no-title": "'''غلطی:''' کوئی ورقہ عنوان متعین کائنی کیتا ڳیا۔",
+	"spamdifftool-no-urls-detected": "کوئی URL کائنی لبھے۔",
+	"spamdifftool-option-domain": "ایں ڈومین توں سارے",
+	"spamdifftool-option-subdomain": "ایں ذیلی ڈومین توں سارے",
+	"spamdifftool-option-directory": "اے ذیلی ڈومین تے ڈائریکٹری",
+	"spamdifftool-option-none": "کجھ کائنی",
+	"spamdifftool-spam-link-text": "اسپیم وچ شامل کرو",
+	"spamdifftool-submit": "جمع کرو",
+	"spamdifftool-summary": "اسپیم بلیک لسٹ وچ شامل تھیندا پیا ہے",
+	"spamdifftool-tool": "اسپیم آلہ",
+	"spamdifftool-urls-detected": "ترمیم(اں) وچ ہیٹھلے URL لبھے ڳئے، تساں کیڑھے اسپیم بلیک لسٹ وچ شامل کرݨا چاہندے او؟ اے اختیارات زیادہ پابندی توں گھٹ پابندی دی ترتیب وچ ہن، پورے ڈومین کوں روکݨ نال اوں ڈومین توں آوݨ آلی ہر شے دے لنک رک ویسی۔ <br /><br />یقینی بݨاؤ جو تساں پورے ڈومین کائنی روکدے جیڑھے ورتݨ آلا کھاتے رکھدے ہن، جیویں blogspot.com، shoutwiki.com، وغیرہ۔"
+}
